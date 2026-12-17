@@ -1,15 +1,12 @@
 # 👋 Hi, I'm Syed Murtaza Haider
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=6C7AE0&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=6C7AE0&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=6C7AE0\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions)" alt="Typing SVG" />
 
-<br/>
+\<p>   \<a href="mailto\:murtazahaider009\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/](https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/SYED-512](https://github.com/SYED-512)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=SYED-512&label=Profile%20Views&color=6c7ae0&style=for-the-badge](https://komarev.com/ghpvc/?username=SYED-512\&label=Profile%20Views\&color=6c7ae0\&style=for-the-badge)" alt="Profile Views" /> \</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-SYED--512-181717?style=for-the-badge&logo=github)](https://github.com/SYED-512)
-![Profile Views](https://komarev.com/ghpvc/?username=SYED-512&label=Profile%20Views&color=6c7ae0&style=for-the-badge)
-
-</div>
+\</div>
 
 ---
 
