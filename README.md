@@ -1,12 +1,23 @@
 # 👋 Hi, I'm Syed Murtaza Haider
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=6C7AE0&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=6C7AE0\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=6C7AE0&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;BS+Computer+Science+Student;Turning+Data+Into+Insights+%26+Solutions" alt="Typing SVG" />
 
-\<p>   \<a href="mailto\:murtazahaider009\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/](https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/SYED-512](https://github.com/SYED-512)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<img src="[https://komarev.com/ghpvc/?username=SYED-512&label=Profile%20Views&color=6c7ae0&style=for-the-badge](https://komarev.com/ghpvc/?username=SYED-512\&label=Profile%20Views\&color=6c7ae0\&style=for-the-badge)" alt="Profile Views" /> \</p>
+<p>
+  <a href="mailto:murtazahaider009@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/SYED-512">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=SYED-512&label=Profile%20Views&color=6c7ae0&style=for-the-badge" alt="Profile Views" />
+</p>
 
-\</div>
+</div>
 
 ---
 
@@ -18,6 +29,7 @@
 - 💼 Former **Data Analytics Intern at Systems Limited**, working with Power BI, Databricks, SQL, and data transformation.
 - 🧠 Exploring machine learning algorithms, big data technologies, and cloud computing.
 - 🌱 Currently strengthening my skills in data engineering, AI, and analytical problem-solving.
+- 📫 Reach me at **murtazahaider009@gmail.com**
 - 📍 Islamabad, Pakistan.
 
 ---
@@ -40,13 +52,14 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Machine Learning & AI**
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Deep_Learning-Python-blue?style=flat-square)
 
 **Tools & Technologies**
 
@@ -60,15 +73,16 @@
 
 ## 💼 Experience
 
-**Data Analytics Intern — Systems Limited**
+### Data Analytics Intern — Systems Limited
 
 - Worked with Power BI and Databricks in a data analytics environment.
 - Performed data cleaning, validation, and transformation.
 - Worked with SQL queries and analytical reporting.
 - Developed dashboards and explored data visualization techniques.
 - Gained exposure to Lakehouse architecture and modern data workflows.
+- Completed Six Sigma White Belt training.
 
-**Web Development & Data Support Intern — Quaid Technologies**
+### Web Development & Data Support Intern — Quaid Technologies
 
 - Gained practical experience in web development.
 - Worked on data analysis and data entry tasks.
@@ -108,13 +122,29 @@
 - Data Engineering & Big Data
 - Cloud Technologies
 - Advanced SQL & Data Analytics
-- Building end-to-end data-driven applications
+- Building End-to-End Data-Driven Applications
 
 ---
 
+## 📫 Connect With Me
+
 <div align="center">
 
-### 💡 Let's Connect & Collaborate!
+<a href="mailto:murtazahaider009@gmail.com">
+  <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/syed-murtaza-haider-a03b52312/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/SYED-512">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💡 Let's Build Something Great Together!
 
 Always interested in learning, building meaningful projects, and collaborating on AI, Machine Learning, and Data Analytics.
 
